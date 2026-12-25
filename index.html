@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pırıl Temizlik | Profesyonel Ev, Ofis & İnşaat Sonrası Temizlik</title>
+    <meta name="description" content="Ev temizliği, ofis temizliği, inşaat sonrası temizlik, koltuk yıkama ve cam temizliği. Hemen online teklif veya randevu alın.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+<!-- ORAR_TR_RESPONSIVE_START -->
+<style id="orar-tr-responsive-guard">
+  *, *::before, *::after { box-sizing: border-box; }
+  html, body { max-width: 100%; overflow-x: hidden; overflow-x: clip; }
+  img, video, canvas, svg, iframe, embed, object { max-width: 100%; }
+  img:not([data-site-logo="true"]):not(#orar-tr-developer-footer img), video { height: auto; }
+  figure { max-width: 100%; margin-left: auto; margin-right: auto; }
+  pre, code { max-width: 100%; overflow-x: auto; white-space: pre-wrap; word-break: break-word; }
+  table { display: block; max-width: 100%; overflow-x: auto; }
+  h1, h2, h3, h4, h5, h6, p, li, figcaption, a, button, span {
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+  }
+  header, nav, .navbar, .topbar, .actions, .hero-actions, .btn-group {
+    max-width: 100%;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  header > *, nav > *, .navbar > *, .brand, .logo, .navbar-brand {
+    min-width: 0;
+    max-width: 100%;
+  }
+  .brand, .logo, .navbar-brand {
+    display: inline-flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .btn, .btn-primary, .btn-secondary, button {
+    max-width: 100%;
+    white-space: normal;
+    text-align: center;
+  }
+  .grid, .cards, .features { max-width: 100%; }
+  @media (max-width: 640px) {
+    header, nav, .navbar { padding: 14px 16px; }
+    .hero, main, section { padding-left: 16px; padding-right: 16px; max-width: 100%; }
+    .hero { margin-top: 36px; margin-bottom: 32px; }
+    h1 { font-size: clamp(1.6rem, 7vw, 2.3rem); line-height: 1.15; }
+    h2 { font-size: clamp(1.3rem, 5.5vw, 1.85rem); line-height: 1.2; }
+    .grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+    .actions { flex-direction: column; align-items: stretch; }
+    .actions .btn-primary, .actions .btn-secondary, .actions a, .actions button { width: 100%; }
+    #orar-tr-developer-footer > div { flex-direction: column; align-items: flex-start; }
+    #orar-tr-developer-footer .orar-tr-site-link { width: 100%; justify-content: center; }
+  }
+  @media (min-width: 641px) and (max-width: 1024px) {
+    .hero, main, section, .grid { padding-left: 20px; padding-right: 20px; }
+  }
+</style>
+<!-- ORAR_TR_RESPONSIVE_END -->
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#hero" class="logo">
+                <i class="fa-solid fa-sparkles"></i>
+                <span>PIRIL<strong>TEMİZLİK</strong></span>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#hero" class="nav-link active">Ana Sayfa</a>
+                <a href="#services" class="nav-link">Hizmetler</a>
+                <a href="#packages" class="nav-link">Paketler</a>
+                <a href="#why" class="nav-link">Neden Biz?</a>
+                <a href="#contact" class="nav-link">İletişim</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="btn btn-primary open-modal"><i class="fa-regular fa-calendar-check"></i> Teklif Al</button>
+                <button class="menu-toggle" id="menuToggle" aria-label="Menüyü Aç">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <span class="hero-badge"><i class="fa-solid fa-leaf"></i> HİJYENİK • GÜVENİLİR • SİGORTALI EKİP</span>
+            <h1 class="hero-title">YAŞAM ALANLARINIZDA <span class="text-teal">FERAH</span> VE KALICI TEMİZLİK</h1>
+            <p class="hero-subtitle">Ev, ofis, villa ve inşaat sonrası temizlik hizmetlerinde eğitimli personel, çevre dostu ürünler ve zamanında teslimat.</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary btn-lg open-modal">
+                    <i class="fa-brands fa-whatsapp"></i> Hemen Fiyat Teklifi Al
+                </button>
+                <a href="#packages" class="btn btn-outline btn-lg">Paketleri İncele</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-num">4.500+</span>
+                    <span class="stat-label">Tamamlanan İş</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-num">%100</span>
+                    <span class="stat-label">Memnuniyet Garantisi</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-num">7/24</span>
+                    <span class="stat-label">Destek Hattı</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services" id="services">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">HİZMETLERİMİZ</span>
+                <h2 class="section-title">Her Alana Özel <span class="text-teal">Temizlik</span> Çözümleri</h2>
+                <p class="section-desc mx-auto">İhtiyacınıza göre tek seferlik derin temizlik veya düzenli periyodik bakım planlayın.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-house-chimney"></i></div>
+                    <div>
+                        <h3>Detaylı Ev Temizliği</h3>
+                        <p>Mutfak, banyo, camlar, zeminler ve ulaşılması zor alanlarda kapsamlı hijyen.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-building"></i></div>
+                    <div>
+                        <h3>Ofis & İş Yeri Temizliği</h3>
+                        <p>Çalışma alanları, toplantı odaları ve ortak kullanım noktaları için düzenli bakım.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-helmet-safety"></i></div>
+                    <div>
+                        <h3>İnşaat & Tadilat Sonrası</h3>
+                        <p>Boya, harç, toz ve etiket kalıntılarının profesyonel ekipmanlarla giderilmesi.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-couch"></i></div>
+                    <div>
+                        <h3>Yerinde Koltuk & Yatak Yıkama</h3>
+                        <p>Vakumlu buharlı sistemlerle leke çıkarma, akar temizliği ve hızlı kuruma.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-box-open"></i></div>
+                    <div>
+                        <h3>Boş Ev / Taşınma Temizliği</h3>
+                        <p>Yeni evinize taşınmadan önce dolap içi dahil tam dezenfeksiyon ve hazırlık.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-window-maximize"></i></div>
+                    <div>
+                        <h3>Cam & Cephe Temizliği</h3>
+                        <p>İz bırakmayan özel solüsyonlarla iç-dış cam ve doğrama temizliği.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section class="section packages" id="packages">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">PAKETLER</span>
+                <h2 class="section-title">Şeffaf <span class="text-teal">Hizmet</span> Paketleri</h2>
+            </div>
+
+            <div class="packages-grid">
+                <div class="package-card">
+                    <span class="package-label">Başlangıç</span>
+                    <h3>Standart Ev (1+1 / 2+1)</h3>
+                    <div class="package-price">2.400 ₺ <span>/ başlangıç</span></div>
+                    <ul>
+                        <li><i class="fa-solid fa-check"></i> 2 kişilik temizlik ekibi</li>
+                        <li><i class="fa-solid fa-check"></i> Mutfak dolap dışı & tezgah</li>
+                        <li><i class="fa-solid fa-check"></i> Banyo & WC dezenfeksiyonu</li>
+                        <li><i class="fa-solid fa-check"></i> İç camlar ve zemin silimi</li>
+                    </ul>
+                    <button class="btn btn-outline btn-block open-modal" data-package="Standart Ev (1+1 / 2+1)">Teklif Al</button>
+                </div>
+
+                <div class="package-card featured">
+                    <span class="package-label">En Çok Tercih Edilen</span>
+                    <h3>Derin & Detaylı (3+1 / 4+1)</h3>
+                    <div class="package-price">4.200 ₺ <span>/ başlangıç</span></div>
+                    <ul>
+                        <li><i class="fa-solid fa-check"></i> 3-4 kişilik uzman ekip</li>
+                        <li><i class="fa-solid fa-check"></i> Dolap içi/dışı & ankastre temizliği</li>
+                        <li><i class="fa-solid fa-check"></i> Buharlı yüzey hijyeni</li>
+                        <li><i class="fa-solid fa-check"></i> Balkon ve doğrama detayı</li>
+                    </ul>
+                    <button class="btn btn-primary btn-block open-modal" data-package="Derin & Detaylı (3+1 / 4+1)">Teklif Al</button>
+                </div>
+
+                <div class="package-card">
+                    <span class="package-label">Kurumsal</span>
+                    <h3>Ofis & Periyodik Plan</h3>
+                    <div class="package-price">Özel Fiyat</div>
+                    <ul>
+                        <li><i class="fa-solid fa-check"></i> Haftalık / aylık sözleşmeli plan</li>
+                        <li><i class="fa-solid fa-check"></i> Sabit ekip ataması</li>
+                        <li><i class="fa-solid fa-check"></i> Fatura ve kurumsal raporlama</li>
+                        <li><i class="fa-solid fa-check"></i> Sarf malzeme desteği</li>
+                    </ul>
+                    <button class="btn btn-outline btn-block open-modal" data-package="Ofis & Periyodik Plan">Teklif Al</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section class="section why" id="why">
+        <div class="container why-grid">
+            <div class="why-image">
+                <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=900&q=80" alt="Profesyonel Temizlik Ekibi">
+            </div>
+            <div class="why-content">
+                <span class="section-tag">NEDEN PIRIL TEMİZLİK?</span>
+                <h2 class="section-title">Güvenle Kapınızı <span class="text-teal">Açabileceğiniz</span> Ekip</h2>
+                <ul class="why-list">
+                    <li><i class="fa-solid fa-shield-check"></i> Kimlik kontrollü ve eğitimli personel</li>
+                    <li><i class="fa-solid fa-droplet"></i> Çocuk ve evcil hayvan dostu temizlik ürünleri</li>
+                    <li><i class="fa-solid fa-clock"></i> Belirlenen saatte eksiksiz başlangıç ve teslim</li>
+                    <li><i class="fa-solid fa-comments"></i> WhatsApp üzerinden hızlı keşif ve net fiyat</li>
+                </ul>
+                <button class="btn btn-primary btn-lg open-modal">Hemen Randevu Oluştur</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container contact-grid">
+            <div class="contact-info">
+                <span class="section-tag">İLETİŞİM</span>
+                <h2 class="section-title">Bizimle <span class="text-teal">İletişime Geçin</span></h2>
+                <p class="section-desc">Metrekare, oda sayısı ve hizmet türünü paylaşın; size en uygun ekip ve fiyatı hemen iletelim.</p>
+                <div class="info-items">
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <h4>Telefon / WhatsApp</h4>
+                            <p><a href="tel:+905551234567">+90 555 123 45 67</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <h4>Hizmet Bölgesi</h4>
+                            <p>Merkez ve Tüm İlçeler</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-regular fa-clock"></i></div>
+                        <div>
+                            <h4>Çalışma Saatleri</h4>
+                            <p>Pazartesi - Pazar: 08:00 - 21:00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <h3>Hızlı Teklif Formu</h3>
+                <p style="color: var(--text-muted); font-size: 0.92rem; margin-bottom: 18px;">Formu açarak metrekare, tarih ve paket seçimiyle WhatsApp teklifi oluşturabilirsiniz.</p>
+                <button class="btn btn-primary btn-block btn-lg open-modal">
+                    <i class="fa-regular fa-calendar-check"></i> Teklif Formunu Aç
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#hero" class="logo">
+                    <i class="fa-solid fa-sparkles"></i>
+                    <span>PIRIL<strong>TEMİZLİK</strong></span>
+                </a>
+                <p>Profesyonel ev, ofis ve inşaat sonrası temizlik hizmetleri.</p>
+            </div>
+            <div class="footer-copy">
+                <p>&copy; 2026 Pırıl Temizlik. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quote Modal -->
+    <div class="modal-backdrop" id="bookingModal">
+        <div class="modal-box">
+            <button class="modal-close" id="closeModal" aria-label="Kapat">&times;</button>
+            <div class="modal-header">
+                <h3>Hızlı <span class="text-teal">Fiyat Teklifi</span></h3>
+                <p>Bilgilerinizi girin, talebinizi WhatsApp üzerinden anında iletelim.</p>
+            </div>
+            <form id="bookingForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="bName">Ad Soyad *</label>
+                        <input type="text" id="bName" placeholder="Adınız Soyadınız" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="bPhone">Telefon *</label>
+                        <input type="tel" id="bPhone" placeholder="05XX XXX XX XX" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="bService">Hizmet / Paket *</label>
+                        <select id="bService" required>
+                            <option value="Standart Ev (1+1 / 2+1)">Standart Ev (1+1 / 2+1)</option>
+                            <option value="Derin & Detaylı (3+1 / 4+1)">Derin & Detaylı (3+1 / 4+1)</option>
+                            <option value="Ofis & Periyodik Plan">Ofis & Periyodik Plan</option>
+                            <option value="İnşaat Sonrası Temizlik">İnşaat Sonrası Temizlik</option>
+                            <option value="Koltuk & Yatak Yıkama">Koltuk & Yatak Yıkama</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="bSize">Tahmini Alan (m²)</label>
+                        <input type="text" id="bSize" placeholder="Örn: 120 m²">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="bDate">Tercih Edilen Tarih *</label>
+                        <input type="date" id="bDate" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="bDistrict">Semt / İlçe *</label>
+                        <input type="text" id="bDistrict" placeholder="Örn: Kocasinan / Merkez" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="bNote">Ek Not (Opsiyonel)</label>
+                    <textarea id="bNote" rows="3" placeholder="Eşyalı/boş durumu, cam sayısı vb."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block btn-lg">
+                    <i class="fa-brands fa-whatsapp"></i> WhatsApp ile Teklif İste
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/905551234567" target="_blank" class="whatsapp-float" aria-label="WhatsApp ile İletişim">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <script src="js/script.js"></script>
+<!-- ORAR_TR_FOOTER_START -->
+<footer id="orar-tr-developer-footer" data-orar-tr-footer="true" style="width:100%;max-width:100%;margin:40px 0 0 0;padding:20px 16px;background:linear-gradient(135deg,#0b0d12 0%,#151822 100%);border-top:1px solid rgba(229,26,36,0.38);box-sizing:border-box;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:#f3f4f6;">
+  <div style="width:100%;max-width:1100px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;box-sizing:border-box;">
+    <a href="https://www.orar.tr" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:#ffffff;min-width:0;max-width:100%;box-sizing:border-box;">
+      <img src="assets/orar-tr-logo.png" alt="Orar TR Logo" width="40" height="40" style="width:40px;height:40px;border-radius:50%;object-fit:cover;border:1.5px solid rgba(229,26,36,0.65);background:#000000;display:block;flex-shrink:0;box-sizing:border-box;" />
+      <span style="display:flex;flex-direction:column;line-height:1.25;text-align:left;min-width:0;box-sizing:border-box;">
+        <span style="font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#ff5c66;">Geliştirici</span>
+        <span style="font-size:15px;font-weight:800;letter-spacing:-0.01em;color:#ffffff;overflow-wrap:anywhere;">Orar TR</span>
+      </span>
+    </a>
+    <a class="orar-tr-site-link" href="https://www.orar.tr" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;padding:9px 16px;border-radius:999px;background:rgba(229,26,36,0.14);border:1px solid rgba(229,26,36,0.45);color:#ff8a90;font-size:13px;font-weight:600;text-decoration:none;line-height:1.2;max-width:100%;overflow-wrap:anywhere;box-sizing:border-box;">
+      <span>https://www.orar.tr</span>
+      <span aria-hidden="true" style="font-size:12px;flex-shrink:0;">&#8599;</span>
+    </a>
+  </div>
+</footer>
+<!-- ORAR_TR_FOOTER_END -->
+</body>
+</html>
